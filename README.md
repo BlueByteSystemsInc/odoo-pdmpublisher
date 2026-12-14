@@ -31,16 +31,8 @@ The companion is a pre-release module, tested locally on Odoo 19. Installing
 this companion on Odoo Online has not been verified. See the
 [test results](docs/odoo19-test-results.md) for the scope of validation.
 
-## Install the Odoo companion
-
-1. Obtain the `19.0` branch of this repository.
-2. Copy `pdmpublisher_bridge` into an Odoo addons directory, or include it in
-   your Odoo.sh project, and restart or rebuild the environment.
-3. Enable developer mode and open **Apps → Update Apps List**.
-4. Search for **SOLIDWORKS Odoo Connector** and install it.
-5. Give the intended users Manufacturing access and open **SOLIDWORKS Odoo Connector**.
-
-For a disposable local environment, see [local development](docs/development.md).
+The Odoo companion is optional and is not required for PDMPublisher synchronization.
+Manufacturing access applies to this companion's menu, not to every connector user.
 
 ## Install and connect PDMPublisher
 
@@ -50,7 +42,7 @@ For a disposable local environment, see [local development](docs/development.md)
    (SOLIDWORKS)** for the current session and startup.
 4. Open **PDMPublisher → Settings → ERP Sync**, select the Odoo connector and
    configure the server URL and API key. Test the connection and save.
-5. Follow the companion's setup guide and validate a sample assembly in a
+5. Validate a sample assembly in a
    test database before using production data.
 
 Product information, BOMs, thumbnails and file uploads are handled by the
