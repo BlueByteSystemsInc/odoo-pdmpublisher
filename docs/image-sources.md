@@ -1,5 +1,8 @@
 # Screenshot sources
 
+The app icon (`static/description/icon.png`) is the PDMPublisher logo,
+copied unchanged from the help center's `images/pdmpublisher_logo.png`.
+
 The listing uses images from the Blue Byte Systems PDMPublisher help center.
 They show the separately installed Windows connector. Sample data illustrates
 the workflow; these images are not screenshots of the Odoo companion.
