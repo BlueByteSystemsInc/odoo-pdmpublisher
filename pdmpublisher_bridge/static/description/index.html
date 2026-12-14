@@ -1,0 +1,59 @@
+<section class="container py-5">
+    <div class="p-4 rounded" style="background-color: #16324f; color: #ffffff;">
+        <p>PDMPublisher Community</p>
+        <h1>SOLIDWORKS Companion</h1>
+        <p class="lead">A starting point in Odoo for your SOLIDWORKS engineering workflow.</p>
+    </div>
+    <div class="row py-4">
+        <div class="col-md-6">
+            <h2>Inside this Odoo module</h2>
+            <ul>
+                <li>A getting-started guide for the PDMPublisher connector.</li>
+                <li>Shortcuts to accessible products and bills of materials.</li>
+                <li>A view of attachments linked to products, variants and BOMs.</li>
+                <li>Existing Odoo access permissions remain in effect.</li>
+            </ul>
+        </div>
+        <div class="col-md-6">
+            <h2>With the external connector</h2>
+            <p>PDMPublisher runs on Windows within SOLIDWORKS. Its Odoo integration synchronizes product information and bills of materials, and uploads CAD files and thumbnails through Odoo's external API.</p>
+            <p>The integration is available in PDMPublisher Community. The Windows application is installed separately and is not included in this module.</p>
+        </div>
+    </div>
+    <h2>See the PDMPublisher connector</h2>
+    <p>Images from the PDMPublisher documentation. These screens belong to the separately installed Windows connector, not the Odoo companion. Sample data illustrates the workflow.</p>
+    <div class="py-4">
+        <h3>Configure the Odoo connector</h3>
+        <p>Choose item matching, readable relation names, property mappings and upload options.</p>
+        <img class="img-fluid d-block mx-auto" src="connector-settings.png" alt="PDMPublisher Odoo connector settings showing item matching and upload options" width="766" height="713"/>
+    </div>
+    <div class="py-4">
+        <h3>Map SOLIDWORKS properties</h3>
+        <p>Pair source properties with ERP fields. This shared mapping-dialog example uses sample fields; available Odoo fields depend on the connected database.</p>
+        <img class="img-fluid d-block mx-auto" src="property-mapping.png" alt="PDMPublisher property mapping dialog with SOLIDWORKS property and ERP field selectors" width="744" height="448"/>
+    </div>
+    <div class="py-4">
+        <h3>Review before committing</h3>
+        <p>Inspect proposed changes before writing to Odoo. Documentation example with sample assembly data.</p>
+        <img class="img-fluid d-block mx-auto" src="sync-review_screenshot.png" alt="PDMPublisher review showing four proposed Odoo changes before commit" width="1164" height="521"/>
+    </div>
+    <div class="py-4">
+        <h3>Check the synchronization results</h3>
+        <p>After committing, review each item's status and any warnings or skipped operations. The report includes options to open the product in Odoo, copy the report or save it. This documentation example shows both successful updates and warnings.</p>
+        <img class="img-fluid d-block mx-auto" src="sync-report.png" alt="PDMPublisher synchronization report showing successful product updates, warnings and omitted operations" width="1124" height="481"/>
+    </div>
+    <h2>Requirements and scope</h2>
+    <p>Requires Windows, SOLIDWORKS, PDMPublisher Community, and Odoo 19 or later with JSON-2 external API access and the necessary user permissions. This companion targets Odoo 19 and depends on Odoo Manufacturing.</p>
+    <p>The record shortcuts show all accessible records, not only synchronized records. This module does not run synchronization, store connector credentials, or provide synchronization logs.</p>
+    <h2>Getting started</h2>
+    <p><a href="https://bluebyte.biz/wp-json/slm_custom/downloadpdmpublisher" target="_blank" rel="noopener noreferrer">Download PDMPublisher for SOLIDWORKS (Windows MSI)</a></p>
+    <p>Close SOLIDWORKS before running the installer. After installation, open Tools &gt; Add-Ins and enable PDMPublisher (SOLIDWORKS) for the current session and startup.</p>
+    <ol>
+        <li>Install the companion in a supported Odoo environment.</li>
+        <li>Open SOLIDWORKS Companion with a Manufacturing user account.</li>
+        <li>Follow the guide to configure the separately installed Windows connector.</li>
+        <li>Validate a sample assembly in a test database before production use.</li>
+    </ol>
+    <p>For installation guidance, contact <a href="mailto:amen@bluebyte.biz">amen@bluebyte.biz</a>.</p>
+    <p>This companion module is free of charge. PDMPublisher and third-party products retain their respective license terms.</p>
+</section>

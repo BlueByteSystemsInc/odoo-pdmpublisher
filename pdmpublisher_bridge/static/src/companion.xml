@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates xml:space="preserve">
+    <t t-name="pdmpublisher_bridge.Companion">
+        <div class="h-100 overflow-auto bg-light p-4">
+            <div class="container py-3">
+                <p class="text-uppercase text-muted">PDMPublisher Community</p>
+                <h1>SOLIDWORKS Companion</h1>
+                <p class="lead">Set up your engineering workflow and find the records you work with in Odoo.</p>
+                <div class="alert alert-info">
+                    Synchronization runs in PDMPublisher on Windows, within SOLIDWORKS.
+                    This companion does not synchronize data or install the Windows connector.
+                </div>
+                <div class="d-flex flex-wrap gap-2 my-4">
+                    <button type="button" class="btn btn-primary" t-on-click="openProducts">Open products</button>
+                    <button type="button" class="btn btn-primary" t-on-click="openBoms">Open bills of materials</button>
+                    <button type="button" class="btn btn-secondary" t-on-click="openAttachments">Open attachments</button>
+                </div>
+                <p class="text-muted">These views show all records you can access, not just records synchronized by PDMPublisher. Attachments are limited to products, product variants and bills of materials. Existing Odoo permissions still apply.</p>
+                <div class="card my-4"><div class="card-body">
+                    <h2>Before you start</h2>
+                    <ul>
+                        <li>A Windows workstation with SOLIDWORKS and PDMPublisher Community installed.</li>
+                        <li>Odoo 19 or later with JSON-2 external API access available for your deployment and subscription.</li>
+                        <li>An Odoo user with the permissions needed for the records being synchronized.</li>
+                        <li>A test database and a small sample assembly for the first synchronization.</li>
+                    </ul>
+                    <h2>Connect and verify</h2>
+                    <ol>
+                        <li><a href="https://bluebyte.biz/wp-json/slm_custom/downloadpdmpublisher" target="_blank" rel="noopener noreferrer">Download PDMPublisher for SOLIDWORKS (Windows MSI)</a>. Close SOLIDWORKS, run the installer, then reopen SOLIDWORKS and enable PDMPublisher (SOLIDWORKS) under Tools, Add-Ins for the current session and startup. Enable its Odoo connector in PDMPublisher Settings, ERP Sync.</li>
+                        <li>In Odoo, open My Preferences, Security, API Keys and create a key with rpc scope. In PDMPublisher Settings, ERP Sync, open the Odoo connector settings and enter the server URL and API key. Leave Database empty unless required by your server. Select Test connection, then Save. Do not enter credentials on this companion screen.</li>
+                        <li>Review product identification, field mappings and BOM options in the connector before sending data.</li>
+                        <li>Synchronize a sample product and assembly from SOLIDWORKS using the connector.</li>
+                        <li>Open products and bills of materials above. Check identifiers, quantities, units, files and thumbnails against the source assembly.</li>
+                        <li>Repeat the sample synchronization and verify that updates do not create unwanted duplicates before using production data.</li>
+                    </ol>
+                    <h2>If something does not appear</h2>
+                    <p>Check the connector's result or error message, the selected database and company, and the Odoo user's access. This companion does not record synchronization results or connection status.</p>
+                </div></div>
+            </div>
+        </div>
+    </t>
+</templates>
