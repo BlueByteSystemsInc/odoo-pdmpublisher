@@ -1,7 +1,7 @@
 # Odoo 19 companion test results
 
 Tested locally on December 14, 2026 using official Odoo 19 and PostgreSQL 16
-containers. Database: `pdmpublisher_local_test`.
+containers and a disposable test database.
 
 | Check | Result |
 | --- | --- |
@@ -18,12 +18,10 @@ containers. Database: `pdmpublisher_local_test`.
 | Uninstall preserves products, BOMs and sample attachments | Passed |
 | Reinstall | Passed |
 
-The local app is available at http://localhost:8069. Use the disposable
-test database above and admin/admin. The service binds only to localhost.
-
 No module code changes were needed for these checks. The test does not
 cover an actual SOLIDWORKS-to-Odoo synchronization, all possible permission
-configurations, or marketplace acceptance. Nothing has been published.
+configurations, or marketplace acceptance. The module has not been published
+to Odoo Apps.
 
 The companion screenshot is saved alongside this report as
 `odoo19-companion.png`.
