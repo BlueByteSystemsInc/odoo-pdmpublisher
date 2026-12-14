@@ -1,4 +1,4 @@
-# SOLIDWORKS Companion for Odoo
+# SOLIDWORKS Odoo Connector
 
 An Odoo companion for **PDMPublisher Community**, providing a setup guide
 and shortcuts to the products, bills of materials and attachments you use
@@ -8,7 +8,7 @@ Synchronization runs in the separately installed PDMPublisher add-in for
 SOLIDWORKS. The companion respects existing Odoo permissions and does not
 store connector credentials.
 
-![SOLIDWORKS Companion running in Odoo 19](docs/odoo19-companion.png)
+![SOLIDWORKS Odoo Connector running in Odoo 19](docs/odoo19-companion.png)
 
 ## Features
 
@@ -37,8 +37,8 @@ this companion on Odoo Online has not been verified. See the
 2. Copy `pdmpublisher_bridge` into an Odoo addons directory, or include it in
    your Odoo.sh project, and restart or rebuild the environment.
 3. Enable developer mode and open **Apps → Update Apps List**.
-4. Search for **SOLIDWORKS Companion** and install it.
-5. Give the intended users Manufacturing access and open **SOLIDWORKS Companion**.
+4. Search for **SOLIDWORKS Odoo Connector** and install it.
+5. Give the intended users Manufacturing access and open **SOLIDWORKS Odoo Connector**.
 
 For a disposable local environment, see [local development](docs/development.md).
 

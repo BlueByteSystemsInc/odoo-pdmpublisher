@@ -1,7 +1,7 @@
 {
-    'name': 'SOLIDWORKS Companion',
+    'name': 'SOLIDWORKS Odoo Connector',
     'summary': 'PDMPublisher setup guide and access to engineering records',
-    'version': '19.0.0.1.0',
+    'version': '19.0.0.1.1',
     'category': 'Manufacturing',
     'author': 'Blue Byte Systems Inc.',
     'license': 'Other proprietary',

@@ -4,7 +4,7 @@
         <div class="h-100 overflow-auto bg-light p-4">
             <div class="container py-3">
                 <p class="text-uppercase text-muted">PDMPublisher Community</p>
-                <h1>SOLIDWORKS Companion</h1>
+                <h1>SOLIDWORKS Odoo Connector</h1>
                 <p class="lead">Set up your engineering workflow and find the records you work with in Odoo.</p>
                 <div class="alert alert-info">
                     Synchronization runs in PDMPublisher on Windows, within SOLIDWORKS.

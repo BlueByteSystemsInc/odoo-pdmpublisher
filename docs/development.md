@@ -8,7 +8,7 @@ disposable local environment. It mounts the companion source read-only.
 3. Open http://localhost:8069 and create a test database with credentials of
    your choice.
 4. Enable developer mode, update the Apps list and install
-   **SOLIDWORKS Companion** (`pdmpublisher_bridge`).
+   **SOLIDWORKS Odoo Connector** (`pdmpublisher_bridge`).
 5. Give a test user Manufacturing access and verify the setup screen and
    product, BOM and attachment shortcuts.
 
