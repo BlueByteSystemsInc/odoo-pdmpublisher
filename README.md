@@ -36,7 +36,7 @@ Manufacturing access applies to this companion's menu, not to every connector us
 
 ## Install and connect PDMPublisher
 
-1. [Download PDMPublisher for SOLIDWORKS](https://bluebyte.biz/wp-json/slm_custom/downloadpdmpublisher).
+1. Visit [pdmpublisher.com](https://pdmpublisher.com/) to download PDMPublisher for SOLIDWORKS.
 2. Close SOLIDWORKS and run the Windows MSI installer.
 3. Reopen SOLIDWORKS. Under **Tools → Add-Ins**, enable **PDMPublisher
    (SOLIDWORKS)** for the current session and startup.

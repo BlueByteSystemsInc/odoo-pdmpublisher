@@ -26,7 +26,7 @@
                     </ul>
                     <h2>Connect and verify</h2>
                     <ol>
-                        <li><a href="https://bluebyte.biz/wp-json/slm_custom/downloadpdmpublisher" target="_blank" rel="noopener noreferrer">Download PDMPublisher for SOLIDWORKS (Windows MSI)</a>. Close SOLIDWORKS, run the installer, then reopen SOLIDWORKS and enable PDMPublisher (SOLIDWORKS) under Tools, Add-Ins for the current session and startup. Enable its Odoo connector in PDMPublisher Settings, ERP Sync.</li>
+                        <li><a href="https://pdmpublisher.com/" target="_blank" rel="noopener noreferrer">Visit pdmpublisher.com to download PDMPublisher for SOLIDWORKS</a>. Close SOLIDWORKS, run the installer, then reopen SOLIDWORKS and enable PDMPublisher (SOLIDWORKS) under Tools, Add-Ins for the current session and startup. Enable its Odoo connector in PDMPublisher Settings, ERP Sync.</li>
                         <li>In Odoo, open My Preferences, Security, API Keys and create a key with rpc scope. In PDMPublisher Settings, ERP Sync, open the Odoo connector settings and enter the server URL and API key. Leave Database empty unless required by your server. Select Test connection, then Save. Do not enter credentials on this companion screen.</li>
                         <li>Review product identification, field mappings and BOM options in the connector before sending data.</li>
                         <li>Synchronize a sample product and assembly from SOLIDWORKS using the connector.</li>
